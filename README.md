@@ -1,2 +1,2 @@
-# EMTeam-Racing
+# EMTeam
 Site de l’équipe 
